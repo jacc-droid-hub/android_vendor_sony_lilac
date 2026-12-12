@@ -551,4 +551,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/lilac/proprietary/vendor/lib64/vendor.semc.hardware.thermal@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.semc.hardware.thermal@1.0.so
 
 PRODUCT_PACKAGES += \
+    ArtFilterCamera-xhdpi-release \
+    CameraCommon \
+    SoundPhotoCamera-xhdpi-release \
     TimeService
